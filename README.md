@@ -2,7 +2,57 @@
 微博文娱热搜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Sat Dec 05 2026 11:21:02 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Sat Dec 05 2026 20:56:40 GMT+0800 (China Standard Time) -->
+1. [尖叫之夜双主桌C位](https://s.weibo.com//weibo?q=%23%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%8F%8C%E4%B8%BB%E6%A1%8CC%E4%BD%8D%23&t=152&Refer=top) - 2636277
+1. [白鹿反戴皇冠](https://s.weibo.com//weibo?q=%23%E7%99%BD%E9%B9%BF%E5%8F%8D%E6%88%B4%E7%9A%87%E5%86%A0%23&t=152&Refer=top) - 1689873
+1. [曝辣堡ID是Angelababy黑称](https://s.weibo.com//weibo?q=%23%E6%9B%9D%E8%BE%A3%E5%A0%A1ID%E6%98%AFAngelababy%E9%BB%91%E7%A7%B0%23&t=152&Refer=top) - 1598039
+1. [尖叫之夜内场](https://s.weibo.com//weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%86%85%E5%9C%BA&t=152&Refer=top) - 1418747
+1. [沈腾边吃边和白鹿聊天](https://s.weibo.com//weibo?q=%23%E6%B2%88%E8%85%BE%E8%BE%B9%E5%90%83%E8%BE%B9%E5%92%8C%E7%99%BD%E9%B9%BF%E8%81%8A%E5%A4%A9%23&t=152&Refer=top) - 843067
+1. [杨紫台下聊嗨了](https://s.weibo.com//weibo?q=%E6%9D%A8%E7%B4%AB%E5%8F%B0%E4%B8%8B%E8%81%8A%E5%97%A8%E4%BA%86&t=152&Refer=top) - 725023
+1. [杨紫张凌赫内场热聊](https://s.weibo.com//weibo?q=%23%E6%9D%A8%E7%B4%AB%E5%BC%A0%E5%87%8C%E8%B5%AB%E5%86%85%E5%9C%BA%E7%83%AD%E8%81%8A%23&t=152&Refer=top) - 718281
+1. [娜扎红毯被喊全名的反应](https://s.weibo.com//weibo?q=%23%E5%A8%9C%E6%89%8E%E7%BA%A2%E6%AF%AF%E8%A2%AB%E5%96%8A%E5%85%A8%E5%90%8D%E7%9A%84%E5%8F%8D%E5%BA%94%23&t=152&Refer=top) - 596231
+1. [黄景瑜关晓彤红毯好酷](https://s.weibo.com//weibo?q=%E9%BB%84%E6%99%AF%E7%91%9C%E5%85%B3%E6%99%93%E5%BD%A4%E7%BA%A2%E6%AF%AF%E5%A5%BD%E9%85%B7&t=152&Refer=top) - 565834
+1. [VOGUE涉事编辑停职](https://s.weibo.com//weibo?q=VOGUE%E6%B6%89%E4%BA%8B%E7%BC%96%E8%BE%91%E5%81%9C%E8%81%8C&t=152&Refer=top) - 561554
+1. [成毅把白鹿逗笑了](https://s.weibo.com//weibo?q=%23%E6%88%90%E6%AF%85%E6%8A%8A%E7%99%BD%E9%B9%BF%E9%80%97%E7%AC%91%E4%BA%86%23&t=152&Refer=top) - 561544
+1. [张凌赫田曦薇没坐一起](https://s.weibo.com//weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%94%B0%E6%9B%A6%E8%96%87%E6%B2%A1%E5%9D%90%E4%B8%80%E8%B5%B7%23&t=152&Refer=top) - 508684
+1. [王楚然不让丞磊晃椅子](https://s.weibo.com//weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E4%B8%8D%E8%AE%A9%E4%B8%9E%E7%A3%8A%E6%99%83%E6%A4%85%E5%AD%90%23&t=152&Refer=top) - 490010
+1. [辣堡离职](https://s.weibo.com//weibo?q=%23%E8%BE%A3%E5%A0%A1%E7%A6%BB%E8%81%8C%23&t=152&Refer=top) - 483618
+1. [尖叫之夜](https://s.weibo.com//weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C&t=152&Refer=top) - 475767
+1. [时代少年团亚太年度受欢迎舞台](https://s.weibo.com//weibo?q=%23%E6%97%B6%E4%BB%A3%E5%B0%91%E5%B9%B4%E5%9B%A2%E4%BA%9A%E5%A4%AA%E5%B9%B4%E5%BA%A6%E5%8F%97%E6%AC%A2%E8%BF%8E%E8%88%9E%E5%8F%B0%23&t=152&Refer=top) - 438478
+1. [王楚然丞磊牵手上台](https://s.weibo.com//weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E4%B8%9E%E7%A3%8A%E7%89%B5%E6%89%8B%E4%B8%8A%E5%8F%B0%23&t=152&Refer=top) - 420407
+1. [胡歌张哲华学杨紫摆pose](https://s.weibo.com//weibo?q=%23%E8%83%A1%E6%AD%8C%E5%BC%A0%E5%93%B2%E5%8D%8E%E5%AD%A6%E6%9D%A8%E7%B4%AB%E6%91%86pose%23&t=152&Refer=top) - 378366
+1. [王楚然一秒变脸](https://s.weibo.com//weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E4%B8%80%E7%A7%92%E5%8F%98%E8%84%B8%23&t=152&Refer=top) - 340529
+1. [白鹿成毅都是艺名](https://s.weibo.com//weibo?q=%23%E7%99%BD%E9%B9%BF%E6%88%90%E6%AF%85%E9%83%BD%E6%98%AF%E8%89%BA%E5%90%8D%23&t=152&Refer=top) - 306476
+1. [田曦薇李一桐同桌](https://s.weibo.com//weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E6%9D%8E%E4%B8%80%E6%A1%90%E5%90%8C%E6%A1%8C&t=152&Refer=top) - 296447
+1. [尖叫之夜红毯](https://s.weibo.com//weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E7%BA%A2%E6%AF%AF&t=152&Refer=top) - 287942
+1. [宝石老舅rap点名](https://s.weibo.com//weibo?q=%23%E5%AE%9D%E7%9F%B3%E8%80%81%E8%88%85rap%E7%82%B9%E5%90%8D%23&t=152&Refer=top) - 259147
+1. [逐玉的红毯呢](https://s.weibo.com//weibo?q=%E9%80%90%E7%8E%89%E7%9A%84%E7%BA%A2%E6%AF%AF%E5%91%A2&t=152&Refer=top) - 257924
+1. [你好星期六](https://s.weibo.com//weibo?q=%E4%BD%A0%E5%A5%BD%E6%98%9F%E6%9C%9F%E5%85%AD&t=152&Refer=top) - 240657
+1. [敖瑞鹏李兰迪聊得好开心](https://s.weibo.com//weibo?q=%23%E6%95%96%E7%91%9E%E9%B9%8F%E6%9D%8E%E5%85%B0%E8%BF%AA%E8%81%8A%E5%BE%97%E5%A5%BD%E5%BC%80%E5%BF%83%23&t=152&Refer=top) - 240234
+1. [杨紫于和伟胡歌坐一起](https://s.weibo.com//weibo?q=%23%E6%9D%A8%E7%B4%AB%E4%BA%8E%E5%92%8C%E4%BC%9F%E8%83%A1%E6%AD%8C%E5%9D%90%E4%B8%80%E8%B5%B7%23&t=152&Refer=top) - 234976
+1. [鸿蒙星光盛典](https://s.weibo.com//weibo?q=%E9%B8%BF%E8%92%99%E6%98%9F%E5%85%89%E7%9B%9B%E5%85%B8&t=152&Refer=top) - 230710
+1. [田曦薇第二套更是美丽](https://s.weibo.com//weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E7%AC%AC%E4%BA%8C%E5%A5%97%E6%9B%B4%E6%98%AF%E7%BE%8E%E4%B8%BD&t=152&Refer=top) - 217874
+1. [孙千 满屏都是大长腿](https://s.weibo.com//weibo?q=%E5%AD%99%E5%8D%83%20%E6%BB%A1%E5%B1%8F%E9%83%BD%E6%98%AF%E5%A4%A7%E9%95%BF%E8%85%BF&t=152&Refer=top) - 213341
+1. [田曦薇一天换了5套造型](https://s.weibo.com//weibo?q=%23%E7%94%B0%E6%9B%A6%E8%96%87%E4%B8%80%E5%A4%A9%E6%8D%A2%E4%BA%865%E5%A5%97%E9%80%A0%E5%9E%8B%23&t=152&Refer=top) - 213335
+1. [白鹿第一位解锁尖叫时刻女星](https://s.weibo.com//weibo?q=%23%E7%99%BD%E9%B9%BF%E7%AC%AC%E4%B8%80%E4%BD%8D%E8%A7%A3%E9%94%81%E5%B0%96%E5%8F%AB%E6%97%B6%E5%88%BB%E5%A5%B3%E6%98%9F%23&t=152&Refer=top) - 213325
+1. [成毅粉丝尖叫声把沈腾吓到了](https://s.weibo.com//weibo?q=%23%E6%88%90%E6%AF%85%E7%B2%89%E4%B8%9D%E5%B0%96%E5%8F%AB%E5%A3%B0%E6%8A%8A%E6%B2%88%E8%85%BE%E5%90%93%E5%88%B0%E4%BA%86%23&t=152&Refer=top) - 198053
+1. [王楚然黑裙盘发](https://s.weibo.com//weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E9%BB%91%E8%A3%99%E7%9B%98%E5%8F%91%23&t=152&Refer=top) - 187808
+1. [尖叫之夜高定](https://s.weibo.com//weibo?q=%23%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E9%AB%98%E5%AE%9A%23&t=152&Refer=top) - 169027
+1. [张凌赫走红毯上来一个飞吻](https://s.weibo.com//weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%B5%B0%E7%BA%A2%E6%AF%AF%E4%B8%8A%E6%9D%A5%E4%B8%80%E4%B8%AA%E9%A3%9E%E5%90%BB&t=152&Refer=top) - 169022
+1. [白鹿王鹤棣曾舜晞坐一桌](https://s.weibo.com//weibo?q=%23%E7%99%BD%E9%B9%BF%E7%8E%8B%E9%B9%A4%E6%A3%A3%E6%9B%BE%E8%88%9C%E6%99%9E%E5%9D%90%E4%B8%80%E6%A1%8C%23&t=152&Refer=top) - 169016
+1. [田曦薇尖叫之夜第三套](https://s.weibo.com//weibo?q=%23%E7%94%B0%E6%9B%A6%E8%96%87%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E7%AC%AC%E4%B8%89%E5%A5%97%23&t=152&Refer=top) - 169007
+1. [央视鸿蒙星光盛典节目单](https://s.weibo.com//weibo?q=%E5%A4%AE%E8%A7%86%E9%B8%BF%E8%92%99%E6%98%9F%E5%85%89%E7%9B%9B%E5%85%B8%E8%8A%82%E7%9B%AE%E5%8D%95&t=152&Refer=top) - 168999
+1. [辣堡刘冲 宜修面前说庶女](https://s.weibo.com//weibo?q=%E8%BE%A3%E5%A0%A1%E5%88%98%E5%86%B2%20%E5%AE%9C%E4%BF%AE%E9%9D%A2%E5%89%8D%E8%AF%B4%E5%BA%B6%E5%A5%B3&t=152&Refer=top) - 156002
+1. [沈腾黄景瑜王楚然尖叫之夜坐一桌](https://s.weibo.com//weibo?q=%23%E6%B2%88%E8%85%BE%E9%BB%84%E6%99%AF%E7%91%9C%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%9D%90%E4%B8%80%E6%A1%8C%23&t=152&Refer=top) - 154934
+1. [刘耀文发言镜头切张真源严浩翔](https://s.weibo.com//weibo?q=%23%E5%88%98%E8%80%80%E6%96%87%E5%8F%91%E8%A8%80%E9%95%9C%E5%A4%B4%E5%88%87%E5%BC%A0%E7%9C%9F%E6%BA%90%E4%B8%A5%E6%B5%A9%E7%BF%94%23&t=152&Refer=top) - 151612
+1. [爱奇艺尖叫之夜内场两个主桌](https://s.weibo.com//weibo?q=%23%E7%88%B1%E5%A5%87%E8%89%BA%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%86%85%E5%9C%BA%E4%B8%A4%E4%B8%AA%E4%B8%BB%E6%A1%8C%23&t=152&Refer=top) - 148225
+1. [尖叫之夜盛典启幕荣誉揭晓](https://s.weibo.com//weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E7%9B%9B%E5%85%B8%E5%90%AF%E5%B9%95%E8%8D%A3%E8%AA%89%E6%8F%AD%E6%99%93&t=152&Refer=top) - 142768
+1. [杨紫胡歌内场忙着打招呼](https://s.weibo.com//weibo?q=%23%E6%9D%A8%E7%B4%AB%E8%83%A1%E6%AD%8C%E5%86%85%E5%9C%BA%E5%BF%99%E7%9D%80%E6%89%93%E6%8B%9B%E5%91%BC%23&t=152&Refer=top) - 141633
+1. [沈腾成毅握手](https://s.weibo.com//weibo?q=%23%E6%B2%88%E8%85%BE%E6%88%90%E6%AF%85%E6%8F%A1%E6%89%8B%23&t=152&Refer=top) - 134961
+1. [刘耀文严浩翔同步捂嘴](https://s.weibo.com//weibo?q=%23%E5%88%98%E8%80%80%E6%96%87%E4%B8%A5%E6%B5%A9%E7%BF%94%E5%90%8C%E6%AD%A5%E6%8D%82%E5%98%B4%23&t=152&Refer=top) - 134906
+1. [丞磊王楚然聊啥呢](https://s.weibo.com//weibo?q=%23%E4%B8%9E%E7%A3%8A%E7%8E%8B%E6%A5%9A%E7%84%B6%E8%81%8A%E5%95%A5%E5%91%A2%23&t=152&Refer=top) - 134759
+1. [薛之谦 疲劳性失聪](https://s.weibo.com//weibo?q=%E8%96%9B%E4%B9%8B%E8%B0%A6%20%E7%96%B2%E5%8A%B3%E6%80%A7%E5%A4%B1%E8%81%AA&t=152&Refer=top) - 133503
+1. [徐志胜喝了20多年的陈皮洗皮水](https://s.weibo.com//weibo?q=%23%E5%BE%90%E5%BF%97%E8%83%9C%E5%96%9D%E4%BA%8620%E5%A4%9A%E5%B9%B4%E7%9A%84%E9%99%88%E7%9A%AE%E6%B4%97%E7%9A%AE%E6%B0%B4%23&t=152&Refer=top) - 131941
 1. [霍启山娜然婚礼邀请函](https://s.weibo.com//weibo?q=%23%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%E9%82%80%E8%AF%B7%E5%87%BD%23&t=152&Refer=top) - 1224051
 1. [刘冲就VOGUE编辑挂人事件道歉](https://s.weibo.com//weibo?q=%23%E5%88%98%E5%86%B2%E5%B0%B1VOGUE%E7%BC%96%E8%BE%91%E6%8C%82%E4%BA%BA%E4%BA%8B%E4%BB%B6%E9%81%93%E6%AD%89%23&t=152&Refer=top) - 856835
 1. [VOGUE编辑 傲慢](https://s.weibo.com//weibo?q=VOGUE%E7%BC%96%E8%BE%91%20%E5%82%B2%E6%85%A2&t=152&Refer=top) - 622591
