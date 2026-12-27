@@ -2,15 +2,62 @@
 微博文娱热搜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Sun Dec 27 2026 16:14:33 GMT+0800 (China Standard Time) -->
-1. [郑合惠子任宥纶吵着吵着亲上了](https://s.weibo.com//weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E4%BB%BB%E5%AE%A5%E7%BA%B6%E5%90%B5%E7%9D%80%E5%90%B5%E7%9D%80%E4%BA%B2%E4%B8%8A%E4%BA%86%23&t=152&Refer=top) - 1409032
-1. [白小纯 没空](https://s.weibo.com//weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%20%E6%B2%A1%E7%A9%BA&t=152&Refer=top) - 1357568
-1. [曝孙怡吴宜泽恋情](https://s.weibo.com//weibo?q=%23%E6%9B%9D%E5%AD%99%E6%80%A1%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%81%8B%E6%83%85%23&t=152&Refer=top) - 1251675
+<!-- 最后更新时间 Sun Dec 27 2026 23:52:21 GMT+0800 (China Standard Time) -->
+1. [纯稚 发卖](https://s.weibo.com//weibo?q=%E7%BA%AF%E7%A8%9A%20%E5%8F%91%E5%8D%96&t=152&Refer=top) - 3845854
+1. [明星真的没有工作了](https://s.weibo.com//weibo?q=%23%E6%98%8E%E6%98%9F%E7%9C%9F%E7%9A%84%E6%B2%A1%E6%9C%89%E5%B7%A5%E4%BD%9C%E4%BA%86%23&t=152&Refer=top) - 3366629
+1. [导演晒金晨王楚然团队朋友圈截图](https://s.weibo.com//weibo?q=%E5%AF%BC%E6%BC%94%E6%99%92%E9%87%91%E6%99%A8%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%9B%A2%E9%98%9F%E6%9C%8B%E5%8F%8B%E5%9C%88%E6%88%AA%E5%9B%BE&t=152&Refer=top) - 1513170
+1. [黄多多晒弟弟妹妹合照](https://s.weibo.com//weibo?q=%23%E9%BB%84%E5%A4%9A%E5%A4%9A%E6%99%92%E5%BC%9F%E5%BC%9F%E5%A6%B9%E5%A6%B9%E5%90%88%E7%85%A7%23&t=152&Refer=top) - 495828
+1. [马柏全](https://s.weibo.com//weibo?q=%E9%A9%AC%E6%9F%8F%E5%85%A8&t=152&Refer=top) - 458067
+1. [告别信 网红](https://s.weibo.com//weibo?q=%E5%91%8A%E5%88%AB%E4%BF%A1%20%E7%BD%91%E7%BA%A2&t=152&Refer=top) - 412260
+1. [XTNS出道预告](https://s.weibo.com//weibo?q=%23XTNS%E5%87%BA%E9%81%93%E9%A2%84%E5%91%8A%23&t=152&Refer=top) - 377950
+1. [内娱口碑反转女明星TOP10](https://s.weibo.com//weibo?q=%23%E5%86%85%E5%A8%B1%E5%8F%A3%E7%A2%91%E5%8F%8D%E8%BD%AC%E5%A5%B3%E6%98%8E%E6%98%9FTOP10%23&t=152&Refer=top) - 340155
+1. [杨超越春晚 小品](https://s.weibo.com//weibo?q=%E6%9D%A8%E8%B6%85%E8%B6%8A%E6%98%A5%E6%99%9A%20%E5%B0%8F%E5%93%81&t=152&Refer=top) - 312148
+1. [后会友期 母带](https://s.weibo.com//weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E6%AF%8D%E5%B8%A6&t=152&Refer=top) - 280933
+1. [xtns](https://s.weibo.com//weibo?q=xtns&t=152&Refer=top) - 280925
+1. [孙怡喜欢的都长一个样子](https://s.weibo.com//weibo?q=%23%E5%AD%99%E6%80%A1%E5%96%9C%E6%AC%A2%E7%9A%84%E9%83%BD%E9%95%BF%E4%B8%80%E4%B8%AA%E6%A0%B7%E5%AD%90%23&t=152&Refer=top) - 528089
+1. [谭松韵说自己体重达到新低](https://s.weibo.com//weibo?q=%23%E8%B0%AD%E6%9D%BE%E9%9F%B5%E8%AF%B4%E8%87%AA%E5%B7%B1%E4%BD%93%E9%87%8D%E8%BE%BE%E5%88%B0%E6%96%B0%E4%BD%8E%23&t=152&Refer=top) - 244756
+1. [Tim称影视飓风几乎没人用手剪片](https://s.weibo.com//weibo?q=%23Tim%E7%A7%B0%E5%BD%B1%E8%A7%86%E9%A3%93%E9%A3%8E%E5%87%A0%E4%B9%8E%E6%B2%A1%E4%BA%BA%E7%94%A8%E6%89%8B%E5%89%AA%E7%89%87%23&t=152&Refer=top) - 220281
+1. [文吉儿 许飞](https://s.weibo.com//weibo?q=%E6%96%87%E5%90%89%E5%84%BF%20%E8%AE%B8%E9%A3%9E&t=152&Refer=top) - 198253
+1. [曝朱梓骁策划向蛋蛋求婚](https://s.weibo.com//weibo?q=%23%E6%9B%9D%E6%9C%B1%E6%A2%93%E9%AA%81%E7%AD%96%E5%88%92%E5%90%91%E8%9B%8B%E8%9B%8B%E6%B1%82%E5%A9%9A%23&t=152&Refer=top) - 178427
+1. [马天宇 狠心](https://s.weibo.com//weibo?q=%E9%A9%AC%E5%A4%A9%E5%AE%87%20%E7%8B%A0%E5%BF%83&t=152&Refer=top) - 160584
+1. [蒋梦婕自曝25岁解约掏光家底](https://s.weibo.com//weibo?q=%23%E8%92%8B%E6%A2%A6%E5%A9%95%E8%87%AA%E6%9B%9D25%E5%B2%81%E8%A7%A3%E7%BA%A6%E6%8E%8F%E5%85%89%E5%AE%B6%E5%BA%95%23&t=152&Refer=top) - 144526
+1. [郑合惠子恐婚任宥纶想领证](https://s.weibo.com//weibo?q=%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E6%81%90%E5%A9%9A%E4%BB%BB%E5%AE%A5%E7%BA%B6%E6%83%B3%E9%A2%86%E8%AF%81&t=152&Refer=top) - 130073
+1. [Lisa营业照引争议](https://s.weibo.com//weibo?q=%23Lisa%E8%90%A5%E4%B8%9A%E7%85%A7%E5%BC%95%E4%BA%89%E8%AE%AE%23&t=152&Refer=top) - 121800
+1. [纯稚](https://s.weibo.com//weibo?q=%E7%BA%AF%E7%A8%9A&t=152&Refer=top) - 121791
+1. [全内娱都在用邓帅一步登天转场](https://s.weibo.com//weibo?q=%23%E5%85%A8%E5%86%85%E5%A8%B1%E9%83%BD%E5%9C%A8%E7%94%A8%E9%82%93%E5%B8%85%E4%B8%80%E6%AD%A5%E7%99%BB%E5%A4%A9%E8%BD%AC%E5%9C%BA%23&t=152&Refer=top) - 112552
+1. [胡歌唐嫣转发繁花官博](https://s.weibo.com//weibo?q=%23%E8%83%A1%E6%AD%8C%E5%94%90%E5%AB%A3%E8%BD%AC%E5%8F%91%E7%B9%81%E8%8A%B1%E5%AE%98%E5%8D%9A%23&t=152&Refer=top) - 105742
+1. [马柏全把私生推倒了](https://s.weibo.com//weibo?q=%23%E9%A9%AC%E6%9F%8F%E5%85%A8%E6%8A%8A%E7%A7%81%E7%94%9F%E6%8E%A8%E5%80%92%E4%BA%86%23&t=152&Refer=top) - 101172
+1. [厉娜马天宇喝咖啡](https://s.weibo.com//weibo?q=%23%E5%8E%89%E5%A8%9C%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%96%9D%E5%92%96%E5%95%A1%23&t=152&Refer=top) - 96709
+1. [曝杨紫录制羊年央视春晚](https://s.weibo.com//weibo?q=%23%E6%9B%9D%E6%9D%A8%E7%B4%AB%E5%BD%95%E5%88%B6%E7%BE%8A%E5%B9%B4%E5%A4%AE%E8%A7%86%E6%98%A5%E6%99%9A%23&t=152&Refer=top) - 87091
 1. [感觉孙怡马上又要发文让吴宜泽滚了](https://s.weibo.com//weibo?q=%23%E6%84%9F%E8%A7%89%E5%AD%99%E6%80%A1%E9%A9%AC%E4%B8%8A%E5%8F%88%E8%A6%81%E5%8F%91%E6%96%87%E8%AE%A9%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%BB%9A%E4%BA%86%23&t=152&Refer=top) - 1020181
+1. [蔡徐坤给粉丝送花](https://s.weibo.com//weibo?q=%23%E8%94%A1%E5%BE%90%E5%9D%A4%E7%BB%99%E7%B2%89%E4%B8%9D%E9%80%81%E8%8A%B1%23&t=152&Refer=top) - 78809
+1. [于适寸头回归了](https://s.weibo.com//weibo?q=%23%E4%BA%8E%E9%80%82%E5%AF%B8%E5%A4%B4%E5%9B%9E%E5%BD%92%E4%BA%86%23&t=152&Refer=top) - 77483
+1. [白小纯 没空](https://s.weibo.com//weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%20%E6%B2%A1%E7%A9%BA&t=152&Refer=top) - 1357568
+1. [金晨沉浸式擀饺子皮](https://s.weibo.com//weibo?q=%23%E9%87%91%E6%99%A8%E6%B2%89%E6%B5%B8%E5%BC%8F%E6%93%80%E9%A5%BA%E5%AD%90%E7%9A%AE%23&t=152&Refer=top) - 76849
+1. [李昱霏想当虞书欣女配](https://s.weibo.com//weibo?q=%23%E6%9D%8E%E6%98%B1%E9%9C%8F%E6%83%B3%E5%BD%93%E8%99%9E%E4%B9%A6%E6%AC%A3%E5%A5%B3%E9%85%8D%23&t=152&Refer=top) - 76841
+1. [金泳勋 入伍](https://s.weibo.com//weibo?q=%E9%87%91%E6%B3%B3%E5%8B%8B%20%E5%85%A5%E4%BC%8D&t=152&Refer=top) - 76836
+1. [杨紫羊年春晚谐音梗](https://s.weibo.com//weibo?q=%23%E6%9D%A8%E7%B4%AB%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E8%B0%90%E9%9F%B3%E6%A2%97%23&t=152&Refer=top) - 76499
+1. [黄宣官宣生女](https://s.weibo.com//weibo?q=%23%E9%BB%84%E5%AE%A3%E5%AE%98%E5%AE%A3%E7%94%9F%E5%A5%B3%23&t=152&Refer=top) - 74292
+1. [王嘉尔亮出五环纹身](https://s.weibo.com//weibo?q=%23%E7%8E%8B%E5%98%89%E5%B0%94%E4%BA%AE%E5%87%BA%E4%BA%94%E7%8E%AF%E7%BA%B9%E8%BA%AB%23&t=152&Refer=top) - 74011
+1. [田栩宁直播](https://s.weibo.com//weibo?q=%E7%94%B0%E6%A0%A9%E5%AE%81%E7%9B%B4%E6%92%AD&t=152&Refer=top) - 69496
+1. [杨超越跳舞真的进步了很多](https://s.weibo.com//weibo?q=%23%E6%9D%A8%E8%B6%85%E8%B6%8A%E8%B7%B3%E8%88%9E%E7%9C%9F%E7%9A%84%E8%BF%9B%E6%AD%A5%E4%BA%86%E5%BE%88%E5%A4%9A%23&t=152&Refer=top) - 68121
+1. [肖战企鹅揣手](https://s.weibo.com//weibo?q=%23%E8%82%96%E6%88%98%E4%BC%81%E9%B9%85%E6%8F%A3%E6%89%8B%23&t=152&Refer=top) - 65434
+1. [向野的我们优酷站内热度破万](https://s.weibo.com//weibo?q=%23%E5%90%91%E9%87%8E%E7%9A%84%E6%88%91%E4%BB%AC%E4%BC%98%E9%85%B7%E7%AB%99%E5%86%85%E7%83%AD%E5%BA%A6%E7%A0%B4%E4%B8%87%23&t=152&Refer=top) - 64074
+1. [林俊杰回应刘德华演唱会差点出事故](https://s.weibo.com//weibo?q=%23%E6%9E%97%E4%BF%8A%E6%9D%B0%E5%9B%9E%E5%BA%94%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%E5%B7%AE%E7%82%B9%E5%87%BA%E4%BA%8B%E6%95%85%23&t=152&Refer=top) - 59542
+1. [黄晓明让无畏去F班](https://s.weibo.com//weibo?q=%23%E9%BB%84%E6%99%93%E6%98%8E%E8%AE%A9%E6%97%A0%E7%95%8F%E5%8E%BBF%E7%8F%AD%23&t=152&Refer=top) - 57941
+1. [郑合惠子上恋综可以积累拍戏素材](https://s.weibo.com//weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E4%B8%8A%E6%81%8B%E7%BB%BC%E5%8F%AF%E4%BB%A5%E7%A7%AF%E7%B4%AF%E6%8B%8D%E6%88%8F%E7%B4%A0%E6%9D%90%23&t=152&Refer=top) - 57219
+1. [李宇春听到高叶再吃一碗的表情](https://s.weibo.com//weibo?q=%23%E6%9D%8E%E5%AE%87%E6%98%A5%E5%90%AC%E5%88%B0%E9%AB%98%E5%8F%B6%E5%86%8D%E5%90%83%E4%B8%80%E7%A2%97%E7%9A%84%E8%A1%A8%E6%83%85%23&t=152&Refer=top) - 54675
+1. [苏醒说后会友期没播出来的都有意思](https://s.weibo.com//weibo?q=%23%E8%8B%8F%E9%86%92%E8%AF%B4%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%B2%A1%E6%92%AD%E5%87%BA%E6%9D%A5%E7%9A%84%E9%83%BD%E6%9C%89%E6%84%8F%E6%80%9D%23&t=152&Refer=top) - 51338
+1. [许飞一句你走吧厉娜慌了](https://s.weibo.com//weibo?q=%E8%AE%B8%E9%A3%9E%E4%B8%80%E5%8F%A5%E4%BD%A0%E8%B5%B0%E5%90%A7%E5%8E%89%E5%A8%9C%E6%85%8C%E4%BA%86&t=152&Refer=top) - 50469
+1. [汪苏泷一镖给电视镖坏了](https://s.weibo.com//weibo?q=%23%E6%B1%AA%E8%8B%8F%E6%B3%B7%E4%B8%80%E9%95%96%E7%BB%99%E7%94%B5%E8%A7%86%E9%95%96%E5%9D%8F%E4%BA%86%23&t=152&Refer=top) - 50118
+1. [马天宇说合不合适只有自己知道](https://s.weibo.com//weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E8%AF%B4%E5%90%88%E4%B8%8D%E5%90%88%E9%80%82%E5%8F%AA%E6%9C%89%E8%87%AA%E5%B7%B1%E7%9F%A5%E9%81%93%23&t=152&Refer=top) - 47966
+1. [剧版哈利波特秋张选角好难](https://s.weibo.com//weibo?q=%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E7%A7%8B%E5%BC%A0%E9%80%89%E8%A7%92%E5%A5%BD%E9%9A%BE&t=152&Refer=top) - 43457
+1. [邓紫棋曾跟律师打电话打到头疼](https://s.weibo.com//weibo?q=%23%E9%82%93%E7%B4%AB%E6%A3%8B%E6%9B%BE%E8%B7%9F%E5%BE%8B%E5%B8%88%E6%89%93%E7%94%B5%E8%AF%9D%E6%89%93%E5%88%B0%E5%A4%B4%E7%96%BC%23&t=152&Refer=top) - 39878
+1. [郑合惠子任宥纶吵着吵着亲上了](https://s.weibo.com//weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E4%BB%BB%E5%AE%A5%E7%BA%B6%E5%90%B5%E7%9D%80%E5%90%B5%E7%9D%80%E4%BA%B2%E4%B8%8A%E4%BA%86%23&t=152&Refer=top) - 1409032
+1. [曝孙怡吴宜泽恋情](https://s.weibo.com//weibo?q=%23%E6%9B%9D%E5%AD%99%E6%80%A1%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%81%8B%E6%83%85%23&t=152&Refer=top) - 1251675
 1. [王楚然 金晨](https://s.weibo.com//weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%20%E9%87%91%E6%99%A8&t=152&Refer=top) - 657838
 1. [文吉儿嘴型被分析后涨粉4000](https://s.weibo.com//weibo?q=%E6%96%87%E5%90%89%E5%84%BF%E5%98%B4%E5%9E%8B%E8%A2%AB%E5%88%86%E6%9E%90%E5%90%8E%E6%B6%A8%E7%B2%894000&t=152&Refer=top) - 596603
 1. [郑渊洁自责让许飞蒙受不白之冤](https://s.weibo.com//weibo?q=%E9%83%91%E6%B8%8A%E6%B4%81%E8%87%AA%E8%B4%A3%E8%AE%A9%E8%AE%B8%E9%A3%9E%E8%92%99%E5%8F%97%E4%B8%8D%E7%99%BD%E4%B9%8B%E5%86%A4&t=152&Refer=top) - 586766
-1. [孙怡喜欢的都长一个样子](https://s.weibo.com//weibo?q=%23%E5%AD%99%E6%80%A1%E5%96%9C%E6%AC%A2%E7%9A%84%E9%83%BD%E9%95%BF%E4%B8%80%E4%B8%AA%E6%A0%B7%E5%AD%90%23&t=152&Refer=top) - 528089
 1. [董子健 吴宜泽](https://s.weibo.com//weibo?q=%E8%91%A3%E5%AD%90%E5%81%A5%20%E5%90%B4%E5%AE%9C%E6%B3%BD&t=152&Refer=top) - 475280
 1. [厉娜是知道飞雪粉多才上的节目](https://s.weibo.com//weibo?q=%23%E5%8E%89%E5%A8%9C%E6%98%AF%E7%9F%A5%E9%81%93%E9%A3%9E%E9%9B%AA%E7%B2%89%E5%A4%9A%E6%89%8D%E4%B8%8A%E7%9A%84%E8%8A%82%E7%9B%AE%23&t=152&Refer=top) - 427752
 1. [白小纯简介](https://s.weibo.com//weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%AE%80%E4%BB%8B&t=152&Refer=top) - 427747
